@@ -1,0 +1,49 @@
+# Local environment and private keys
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+.idea/
+.vs/
+.vscode/*.local.json
+*.suo
+*.user
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Dependencies and generated caches
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.next/
+.nuxt/
+*.tsbuildinfo
+
+# Build and test output
+/dist/
+/build/
+/coverage/
+.coverage
+htmlcov/
